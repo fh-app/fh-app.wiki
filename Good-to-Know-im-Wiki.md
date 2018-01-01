@@ -1,5 +1,3 @@
-### Kommunikation mit der IT der FH Burgenland
-
 ### Nutzung des Wikis in GitHub
 
 **Links erstellen**<br>
