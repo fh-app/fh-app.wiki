@@ -1,16 +1,14 @@
-# Google Play Store
-
 Damit die App im Google Play Store verfügbar ist, muss sie den Richtlinien für Android-Inhalte entsprechen<br>
 Siehe dazu: https://play.google.com/intl/de/about/developer-content-policy/.<br>
 Die FH Burgenland App ist kostenlos im Google Play Store verfügbar und befindet sich derzeit in der Alpha Testphase. Die Applikation könnte jederzeit auch aus der Alpha Testphase heraus veröffentlicht werden. Die ERED-Gruppe 2017/18 hat sich in Absprache mit Auftraggeber und Coach gegen eine Veröffentlichung entschieden, da zum Zeitpunkt der Abgabe nicht alle relevanten Features fertiggestellt waren.
 
-## Mobile Application Testing
+## Schritt 1: Mobile Application Testing
 
 Vor der finalen Veröffentlichung sollte die Applikation einem NutzerInnentest unterzogen werden. Dieser ist innerhalb eines geschlossenen Nutzerkreises beliebig lange durchführbar. Ziel ist, dass NutzerInnen noch während der finalen Entwicklungsphase Feedback geben können. Jeder Tester und jede Testerin kann per E-Mail Feedback geben und zu jedem beliebigen Zeitpunkt wieder aus dem Testprogramm aussteigen.<br>
 Unter folgendem Link können TesterInnen eingeladen werden: https://play.google.com/apps/testing/com.fhapp.setup
 
 Bevor die Testphase beginnt müssen die Entwicklung der App und Festlegung des finalen Designs abgeschlossen sein. Anschließend folgen die Anmeldung im Google Play Store bzw. im Apples App Store.<br>
-Siehe dazu: https://support.google.com/googleplay/android-developer/answer/3131213?hl=de
+Siehe dazu: [https://support.google.com/googleplay/android-developer/answer/3131213?hl=de](https://support.google.com/googleplay/android-developer/answer/3131213?hl=de)
 
 Test, die durchgeführt werden sollten:
 
@@ -25,7 +23,8 @@ Test, die durchgeführt werden sollten:
 <li>Können weitere Anwendungen und Funktionen des Geräts problemlos ausgeführt werden, wenn die App minimiert wurde?</li>
 <li>Minimiert sich die App automatisch, wenn ein Anruf eingeht?</li>
 <li>Werden SMS und andere Benachrichtigungen während der App-Nutzung angenommen und gespeichert?</li></ul></p>
-Siehe dazu: https://hosting.1und1.de/digitalguide/websites/web-entwicklung/modultests-in-der-software-entwicklung/
+Mehr dazu <a href="https://hosting.1und1.de/digitalguide/websites/web-entwicklung/modultests-in-der-software-entwicklung">hier</a>
+
 
 ### Usability-Test
 <p>Wie benutzerfreundlich ist die App? (Anmerkung: das muss tatsächlich auf den eigenen Geräten getestet werden bzw. sollten auch andere darum gebeten werden, die App zu testen und uns Feedback zu geben)
@@ -54,3 +53,38 @@ Calabash ist ebenfalls gratis, allerdings ist der Funktionsumfang geringer.
 Bei TestFairy wird die App hochgeladen und andere können sie sich herunterladen und testen – man bekommt also einen Crowdtest. Die App verfügt über eine Fehler-Reporting-Funktion und kann Videoaufnahmen der App-Testnutzung erstellen. Ist kostenlos.
 
 Ubertesters hilft beim Beta-Testing. Man kann im Team zusammenarbeiten und ebenfalls Crowdtests durchführen. Die Variante mit den wenigsten Features ist kostenlos.
+
+## Schritt 2: im Store hochladen
+
+<p>Eine App muss im APK-Format (Android Package) vorliegen, damit sie im Android-Betriebssystem installiert werden kann. Eine APK-Datei enthält, so wie z.B. eine ZIP-Datei, alle Bestandteile einer Anwendung in komprimierter Form.
+Diese Datei muss aber auch signiert werden. Diese digitale Signatur dient dem Nachweis der Urheberschaft der App. Gibt es bereits eine Signatur, kann diese gleich für weitere Android-Anwendungen genutzt werden.</p>
+
+<p>App in das APK-Format + Signatur übertragen:<br>
+<ul>
+<li>Im <a href="https://developer.android.com/studio/index.html">Android Studio</a> das App-Projekt öffnen. Unter dem Reiter „Build“ auf den Menüpunkt „Generate Signed APK“ gehen.</li>
+<li>In dem neu geöffneten Fenster den Key Store Path fest (den Speicherort für die App-Signatur bzw. den Key) festlegen. Besteht ein solcher Speicherpfad bereits durch vorherige Android-Anwendungen, kann dieser einfach wiederverwendet werden.<br>Gibt es noch keinen, dann einen neuen Speicherort inkl. Passwort anlegen. Dann unter Alias den Namen des Keys und das Passwort anlegen, dann Gültigkeit der Signatur erstellen (25 Jahre werden empfohlen) und mindestens eine weitere Angabe in dem Zertifikat eingeben (beispielsweise Vor- und Nachnamen oder den Firmennamen).</li>
+<li>Next: Zielordner für die signierte APK-Datei eintragen und angeben, ob es sich um eine <strong>Testversion der App („debug“)</strong> oder eine <strong>fertige App („release“)</strong> handelt. Sobald unter „Build Type“ die Release-Version ausgewählt wird, muss im darunterliegenden Feld angegeben, ob es sich um eine kostenlose oder kostenpflichtige Anwendung handelt. Dann alles mit Finish bestätigen. Dann wird die signierte APK-Datei in dem von festgelegten Ordner generiert und kann als App im Play Store veröffentlicht werden.</li></ul></p>
+
+<p>Die App ist dann nicht gleich im Play Store erhältlich, sondern wird noch von Google geprüft.
+
+Der Upload der App erfolgt über die Google Play Developer Console
+
+Wenn man keinen Alpha- oder Beta-Test mehr machen will, weil die App bereits getestet wurde, kann man die „Erste APK-Datei in der Produktionsphase hochladen“ in Form der signierten App hochladen, die zuvor in Android Studio erstellt wurde. </p>
+
+<p><strong>Nächster Schritt: Store-Eintrag</strong></p>
+
+<p>Hier werden alle Informationen angezeigt, die später den Usern gezeigt werden
+<ul><li><strong>Produktionsdetails</strong>: Sprache und Titel der App, eine kurze Beschreibung, die die App vorstellt und eine ausführliche Beschreibung der App für die Detailseite im Play Store</li>
+<li><strong>Grafikinhalte</strong>: mindestens zwei Screenshots hochladen, um die App im Play Store zu veranschaulichen (mind. 320 px, max. 3840 px, als JPEG- oder 24-Bit-PNG-Datei, Seitenverhältnis nicht größer als 2 : 1)
+Außerdem braucht man ein hochauflösendes Symbol (32-Bit-PNG, 512 x 512 px) und eine Vorstellungsgrafik (1024 px breit, 500 px hoch, 24-Bit-PNG)</li>
+<li><strong>Kategorisierung</strong>: Im Feld App-Typ festlegen, ob es sich um ein Spiel oder eine andere App handelt, im Feld Kategorie das Themenfeld eingrenzen
+Einstufung des Inhalts zeigt, ob es eine Altersbeschränkung geben sollte</li>
+<li><strong>Kontaktinformationen</strong>: E-Mail-Adresse unbedingt angeben</li>
+<li><strong>Datenschutzerklärung</strong>: vor allem, wenn die App auf vertrauliche Nutzer- bzw. Gerätedaten zugreift. Die Datenschutzerklärung soll auf einer Webseite hinterlegt werden, die URL kann dann ins dafür vorgesehene Feld eingetragen werden (Webseite dafür kann über Google Docs oder Google Sites erstellt werden). Guter Überblick über App-Datenschutzerklärungen gibt es <a href="datenschutzbeauftragter-info.de">hier</a> </li></ul></p>
+
+
+<p><strong>Wartung der App</strong></p>
+
+Abstürze und ANRs (Application Not Responding)<br>
+Neue Version einer veröffentlichen App hochladen (Version benennen!)<br>
+App-Store-Optimierung
