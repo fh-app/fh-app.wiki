@@ -8,7 +8,18 @@ Konkret ergaben sich daraus folgende Arbeitspakete, deren Umsetzung im Rahmen de
 * Erweiterung der Indoor Navigation auf Standort Pinkafeld (Programmierung)
 * Erweiterung von Start- und Endpunkt (Programmierung)
 
-## Pläne 
+Die Planung und Umsetzung der Indoor Navigation hat einen großen Teil der Projektzeit in Anspruch genommen. Für jede Erweiterung der vorhandenen Features sollte ausreichend Zeit eingeplant werden.
+
+## Raumpläne
+Die vorhandenen Raumpläne für den Standort Eisenstadt wurden vom MIMK-2015-Team übernommen. Auf Basis dessen wurden die neuen Raumpläne für Pinkafeld erstellt. 
+
+Über DI (FH) Martin Mühl, Leitung Infrastrukturmanagement, Beschaffung und Sicherheit, wurden uns die aktuellen Raumpläne für Pinkafeld zur Verfügung gestellt. Da es sich hierbei um Baupläne handelte, die aus Designgründen so nicht einfach übernommen werden konnten, wurden die Pläne für die einzelnen Stockwerke händisch in Adobe Illustrator nachgebaut.
+
+### Das Grid
+![Raumplan Pinkafeld Grid](fh-app/wiki-images/Grid.JPG )
+
+
+
 ## Implementierung
 ## Programmierung (A* Algorithmus)
 ## Nutzung
