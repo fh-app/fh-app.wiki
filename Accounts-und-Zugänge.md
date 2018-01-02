@@ -17,5 +17,5 @@ PW: Ered2016
 https://play.google.com/apps/testing/com.fhapp.setup
 
 
-**Feedback-E- Mailadresse**<br>
+**Feedback E-Mailadresse**<br>
 fh.burgenland.app@gmail.com
