@@ -29,7 +29,7 @@ Im nächsten Schritt wird ein Excel File erstellt, das aufzeigt, welche Teile be
 
 ![Grid Excel](https://github.com/fh-app/fh-app/blob/master/wiki-images/grid-excel.JPG)
 
-*** Die Raumliste
+### Die Raumliste
 Auf Basis des erstellten Grids werden die Koordinaten für die einzelnen Räume festgelegt. Jeder Raum muss einzigartige Koordinaten erhalten, um eine korrekte Navigation zu ermöglichen. Die fertige Raumliste muss als CSV Datei abgespeichert werden. Wichtig ist, die Reihenfolge der Spalten einzuhalten: Raum ID, Stockwerk, Zeile, Spalte, Bezeichnung. 
 
 ![Raumliste Beispiel](https://github.com/fh-app/fh-app/blob/master/wiki-images/raumliste-beispiel.JPG)
