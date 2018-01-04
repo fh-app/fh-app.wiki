@@ -11,8 +11,9 @@ Babsi
 * Verlinkung zwischen den Leitfäden-Seiten anpassen
 * Leitfäden responsive machen
 * Akkordion für ÖH Infos machen
-* Plan Eisenstadt 2. OG neu machen (warum verschwommen?)
+* [done] Plan Eisenstadt 2. OG neu machen (warum verschwommen?)
 * SOG Fehler ausbessern
 * Mensa RSS-Feed checken
 
 # Fehler
+* Navi PK: Start von Haupteingang in ein anderes Gebäude nicht möglich (keine Animation)
