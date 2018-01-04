@@ -18,3 +18,4 @@ Babsi
 
 # Fehler
 * Navi PK: Start von Haupteingang in ein anderes Gebäude nicht möglich (keine Animation)
+* Mail-To + Tel: Verlinkung funktioniert nicht auf mobilen Devices -> Macher fragen!
