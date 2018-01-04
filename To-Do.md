@@ -7,4 +7,12 @@ Daniel
 * Header auf jeder Seite gleich groß
 * offene Punkte und Fragen für FR aufschreiben
 
+Babsi
+* Verlinkung zwischen den Leitfäden-Seiten anpassen
+* Leitfäden responsive machen
+* Akkordion für ÖH Infos machen
+* Plan Eisenstadt 2. OG neu machen (warum verschwommen?)
+* SOG Fehler ausbessern
+* Mensa RSS-Feed checken
+
 # Fehler
