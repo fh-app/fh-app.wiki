@@ -13,7 +13,8 @@ Babsi
 * Akkordion für ÖH Infos machen
 * [done] Plan Eisenstadt 2. OG neu machen (warum verschwommen?)
 * SOG Fehler ausbessern
-* Mensa RSS-Feed checken
+* Schrift größer bei PK Plänen
+* Mensa RSS-Feed Infos einholen (Link ist bereits vorhanden, siehe Linksammlung)
 
 # Fehler
 * Navi PK: Start von Haupteingang in ein anderes Gebäude nicht möglich (keine Animation)
