@@ -10,7 +10,7 @@ Daniel
 Babsi
 * Verlinkung zwischen den Leitfäden-Seiten anpassen
 * Leitfäden responsive machen
-* Akkordion für ÖH Infos machen
+* [done] Akkordion für ÖH Infos machen
 * [done] Plan Eisenstadt 2. OG neu machen (warum verschwommen?)
 * [done] SOG Fehler ausbessern
 * Schrift größer bei PK Plänen
