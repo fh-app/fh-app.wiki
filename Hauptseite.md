@@ -3,7 +3,7 @@ Die Hauptseite der App - welche direkt nach dem Ladescreen erscheint - besteht a
 * Feature-Übersicht
 
 # Header
-Der Header, bestehend aus FH-Logo und Burger Button, ist auf jeder Seite der Anwendung gleich (mit Ausnahme des Ladebildschirms). Aufgrund der Wichtigkeit dieses Teils, gibt es dazu eine eigene Seite: [LINK EINFÜGEN!!!!!!]
+Der Header, bestehend aus FH-Logo und Burger Button, ist auf jeder Seite der Anwendung gleich (mit Ausnahme des Ladebildschirms). Aufgrund der Wichtigkeit dieses Teils, gibt es dazu eine eigene Seite: [Der Header](https://github.com/fh-app/fh-app/wiki/Der-Header)
 
 # Feature-Übersicht
 Die Feature-Übersicht spiegelt alle Funktionen der App wieder. Da es sich hier um die Hauptdarstellung und die "Landingpage" nach dem Ladebildschirm handelt, gibt es eine Reihe von Anforderungen an diese Seite:
