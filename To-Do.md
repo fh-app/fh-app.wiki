@@ -1,10 +1,12 @@
 # Wer macht was
 Daniel
-* Hauptmenü-Punkte Schrift anpassen (+Hover)
-* Pop-Up Menü anpassen + Animation
+* [done] Hauptmenü-Punkte Schrift anpassen (+Hover)
+* [done] Pop-Up Menü anpassen
+* Animation des Pop-Up Menüs
 * Burger Botton auch als Close-Button
-* Verlinkungen des PopUp Menüs
+* [done] Verlinkungen des PopUp Menüs
 * Header auf jeder Seite gleich groß
+* [done] CIS + Kalender nach unten verschieben
 * offene Punkte und Fragen für FR aufschreiben
 
 Babsi
