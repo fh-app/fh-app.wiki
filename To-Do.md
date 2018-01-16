@@ -8,6 +8,8 @@ Daniel
 * Header auf jeder Seite gleich groß
 * [done] CIS + Kalender nach unten verschieben
 * offene Punkte und Fragen für FR aufschreiben
+* Schrift im Menü ev größer und ohne Versalien
+* PopUp mit overflow hidden (=alles was darüber hinausgeht über den container ist weg) -- position -100% (ist genau außerhalb des screens) und dann position left 0 (=position am screen erscheint) und dann transition machen um das PopUp zu animieren
 
 Babsi
 * Verlinkung zwischen den Leitfäden-Seiten anpassen
@@ -22,4 +24,12 @@ Babsi
 * Navi PK: Start von Haupteingang in ein anderes Gebäude nicht möglich (keine Animation)
 * * Igor: Erledigt
 * Mail-To + Tel: Verlinkung funktioniert nicht auf mobilen Devices -> Macher fragen!
-* Unter ÖH: Button "Deine Hochschulvertretung" schmäler als die anderen zwei
+- on click Funktion mit JavaScript und dann auf alle Links (ÖH) anwenden. Wird bei Personen ws nicht funktionieren --> wegen parsen (siehe forum Stackoverflow)
+- Plugin?
+* [done] Unter ÖH: Button "Deine Hochschulvertretung" schmäler als die anderen zwei
+* Navi: 
+alle Grafiken von Haus aus ausblenden, auch die erste
+.mapimage: position-relative
+*Landscape Modus deaktivieren
+* News-Seite: Whitelisting für FB in xml Datei 
+* Mensa-Feed mit iframe (Whitelisting!), E-Mail Verlauf mit Erlaubnis zur Nutzung dokumentieren!!
