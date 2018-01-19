@@ -24,12 +24,9 @@ Babsi
 * Navi PK: Start von Haupteingang in ein anderes Gebäude nicht möglich (keine Animation)
 * * Igor: Erledigt
 * Mail-To + Tel: Verlinkung funktioniert nicht auf mobilen Devices -> Macher fragen!
-- on click Funktion mit JavaScript und dann auf alle Links (ÖH) anwenden. Wird bei Personen ws nicht funktionieren --> wegen parsen (siehe forum Stackoverflow)
-- Plugin?
+- on click Funktion mit JavaScript und dann auf alle Links (ÖH) anwenden. - Plugin?
 * [done] Unter ÖH: Button "Deine Hochschulvertretung" schmäler als die anderen zwei
-* Navi: 
-alle Grafiken von Haus aus ausblenden, auch die erste
-.mapimage: position-relative
-*Landscape Modus deaktivieren
+* [done] Navi: alle Grafiken von Haus aus ausblenden, auch die erste .mapimage: position-relative
+* Landscape Modus deaktivieren
 * News-Seite: Whitelisting für FB in xml Datei 
 * Mensa-Feed mit iframe (Whitelisting!), E-Mail Verlauf mit Erlaubnis zur Nutzung dokumentieren!!
