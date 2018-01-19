@@ -12,13 +12,17 @@ Daniel
 * PopUp mit overflow hidden (=alles was darüber hinausgeht über den container ist weg) -- position -100% (ist genau außerhalb des screens) und dann position left 0 (=position am screen erscheint) und dann transition machen um das PopUp zu animieren
 
 Babsi
-* Verlinkung zwischen den Leitfäden-Seiten anpassen
-* Leitfäden responsive machen
+* [done] Leitfäden responsive machen
 * [done] Akkordion für ÖH Infos machen
 * [done] Plan Eisenstadt 2. OG neu machen (warum verschwommen?)
 * [done] SOG Fehler ausbessern
 * [done] Schrift größer bei PK Plänen
 * Mensa RSS-Feed Infos einholen (Link ist bereits vorhanden, siehe Linksammlung)
+
+# To Do Allgemein
+* Mensa Seite (mit iframe und Link --> whitelisting!)
+* Alumni Seite mit Link zur Alumni Website
+* Stundenplan Seite anpassen (Dummy text?)
 
 # Fehler
 * Navi PK: Start von Haupteingang in ein anderes Gebäude nicht möglich (keine Animation)
