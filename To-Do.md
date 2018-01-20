@@ -34,3 +34,4 @@ Babsi
 * Landscape Modus deaktivieren
 * News-Seite: Whitelisting für FB in xml Datei 
 * Mensa-Feed mit iframe (Whitelisting!), E-Mail Verlauf mit Erlaubnis zur Nutzung dokumentieren!!
+* Umgebungsplan: Eisenstadt lädt erst, wenn Pinkafeld geladen wurde + Plan zu groß
