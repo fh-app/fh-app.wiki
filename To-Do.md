@@ -21,7 +21,7 @@ Babsi
 
 # To Do Allgemein
 * Mensa Seite (mit iframe und Link --> whitelisting!)
-* Alumni Seite mit Link zur Alumni Website
+* [done] Alumni Seite mit Link zur Alumni Website
 * Stundenplan Seite anpassen (Dummy text?)
 
 # Fehler
