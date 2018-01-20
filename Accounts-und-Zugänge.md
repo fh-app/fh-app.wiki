@@ -1,12 +1,8 @@
 **GitHub Konto**<br>
-Username: fh-app <br>
-Passwort: FH-App2017
 
 
 **Google Konto**<br>
 Benutzer: FH Burgenland<br>
-E-Mail: fh.burgenland.app@gmail.com<br>
-PW: Ered2016
 
 
 **Developer Console**<br>
