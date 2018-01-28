@@ -5,8 +5,8 @@ Auf Basis der [[Umfrage|Umfrage und Fokusgruppe]], die im Frühjahr 2017 unter d
 
 Konkret ergaben sich daraus folgende Arbeitspakete, deren Umsetzung im Rahmen des Projekts 2017/18 durchgeführt wurden:
 * Erstellung der Raumpläne für Pinkafeld 
-* Erweiterung der Indoor Navigation auf Standort Pinkafeld (Programmierung)
-* Erweiterung von Start- und Endpunkt (Programmierung)
+* Erweiterung der Indoor Navigation auf Standort Pinkafeld 
+* Erweiterung von Start- und Endpunkt
 
 Die Planung und Umsetzung der Indoor Navigation hat einen großen Teil der Projektzeit in Anspruch genommen. Für jede Erweiterung der vorhandenen Features sollte ausreichend Zeit eingeplant werden.
 
@@ -19,7 +19,7 @@ Die vorhandenen Raumpläne für den Standort Eisenstadt wurden vom MIMK-2015-Tea
 
 ![Raumplan Pinkafeld Grid](https://github.com/fh-app/fh-app/blob/master/wiki-images/Grid.JPG)
 
-Die Grundlage für eine funktionierende Indoor Navigation bildet das sogenannte Grid. Dabei handelt es sich um ein 30x24 großes Raster, das über jeden einzelnen Raumplan gelegt wurde. Das Grid dient dazu, festzulegen, welche Teile des Plans begehbar sind und welche nicht. 
+Die Grundlage für eine funktionierende Indoor Navigation bildet das sogenannte Grid. Dabei handelt es sich um ein 30x24 großes Raster, das über jeden einzelnen Raumplan gelegt wurde. Das Grid dient dazu, festzulegen, welche Teile des Plans begehbar sind und welche nicht. Jeder Punkt, der für den User in der Navigation sichtbar ist, wird einem Kästchen des Grids zugeordnet. 
 
 **Wichtig:** Die Raumpläne müssen links und rechts exakt am Rand (also am Ende der äußersten Räume) abgeschnitten und gespeichert werden. 
 **Auch wichtig:** Türen sollen so eingezeichnet werden, dass sie möglichst in der Mitte eines Kästchens im Grid sind. 
@@ -35,8 +35,14 @@ Auf Basis des erstellten Grids werden die Koordinaten für die einzelnen Räume 
 ![Raumliste Beispiel](https://github.com/fh-app/fh-app/blob/master/wiki-images/raumliste-beispiel.JPG)
 
 ## Programmierung (A* Algorithmus)
+Für die Programmierung der Indoor Navigation kommt der A* Algorithmus zum Einsatz. Dieser ist besonders gut dafür geeignet, den kürzesten Abstand zwischen zwei definierten Punkten zu berechnen. Anhand des Grids wird dem Algorithmus vermittelt, welche Teile des Weges begehbar sind. 
 
 ## Nutzung
-Die Indoor Navigation ist nun sowohl für den Standort Eisenstadt als auch für Pinkafeld verfügbar. User haben die Möglichkeit zwischen den Standorten zu switchen und jeweils einen individuellen Start- und Endraum festzulegen. Außerdem können User auswählen, ob eine Animation der Navigation erfolgen oder ob der Pfad als Ganzes eingeblendet werden soll.
+Die Indoor Navigation ist nun sowohl für den Standort Eisenstadt als auch für Pinkafeld verfügbar. User haben die Möglichkeit zwischen den Standorten zu switchen und jeweils einen individuellen Start- und Endraum festzulegen.
 
 ## Fazit und Ausblick
+Wie obern erwähnt, bildet die Indoor Navigation einen zentralen Teil der FH App. Sie kann mit verschiedenen Funktionen verknüpft werden und so über die ganze FH App hinweg zum Einsatz kommen. 
+
+Ursprünglich geplant war eine Integration mit dem Stundenplan. Über einen Klick könnten Studierende aus dem Stundenplan hinaus, die Raumsuche beginnen. Eine Idee war auch das einbinden von Push-Benachrichtigungen. 10 Minuten vor dem Beginn einer neuen Lehrveranstaltung bekommt der User eine Benachrichtigung, die ihn daran erinnert, dass seine LV in Kürze beginnt und in welchem Raum sie stattfindet. Mit einem Klick auf die Benachrichtigung könnten User automatisch zum jeweiligen Raum navigiert werden. 
+
+Eine Integration dieser Art wurde bereits auf der Seite Personen testweise eingebaut. Für jene Personen, die einen fixen Raum an der FH Burgenland haben, kann neben einem mailto Link auch ein Link zur Navigation aufscheinen. Testweise wurde das beispielsweise für Projektauftraggeber Dr. Michael Roither eingebaut. Weitere Details dazu, gibt es auf der Seite [[Personen|Personen]]
