@@ -12,6 +12,7 @@ In weiterer Folge sollte hier ein Weg gefunden werden, wie mehrere Nachrichten-Q
 
 ## Öffnungszeiten
 Die Seite Öffnungszeiten dient der Übersicht über aktuelle Öffnungszeiten an den Studienzentren Eisenstadt und Pinkafeld. Damit der Code dieser Seite übersichtlich bleibt, wurde er mittels JavaScript dynamisch gestaltet. In der Datei oeffnungszeiten.csv sind die aktuellen Öffnungszeiten hinterlegt. 
+
 In news.html ist ersichtlich, dass die Öffnungszeiten in einer Tabelle dargestellt werden. Das zugehörige JS file (opentime.js) bereitet die Daten aus der oeffnungszeiten.csv Datei entsprechend auf.
 
 Sollten sich die Öffnungszeiten in Zukunft ändern, muss dies in der Datei oeffnungszeiten.csv vermerkt werden. Die Änderungen werden automatisch übernommen und dargestellt.  
@@ -26,7 +27,8 @@ Insgesamt gibt es sechs einzelne Leitfäden, die auf dieser Unterseite dargestel
 * Anrechnung von Lehrveranstaltungen
 * Studienabschluss
 * Alumni Botschafter
-Mit einem Klick auf den jeweiligen Butten wird das dazugehörige Bild aufgerufen. Das macht die Funktion `changeImage` möglich, die jedem `<button>` zugewiesen wurde. In news.js ist definiert, wie die Funktion `changeImage` aufgebaut ist. 
+Mit einem Klick auf den jeweiligen Butten wird das dazugehörige Bild aufgerufen. Das macht die `function changeImage` möglich, die jedem `<button>` als onclick Element zugewiesen wurde. In news.js ist definiert, wie die `function changeImage` aufgebaut ist. 
+
 Unterhalb der sechs Buttons werden die jeweiligen Bilder angezeigt. Mit jedem Button ist ein anderes Bild verknüpf, das durch den Klick aufgerufen wird. So ist die Navigation für den User so einfach wie möglich gestaltet und er muss nicht zwischen verschiedenen Seiten hin und her springen. Für den User ändert sich nur der Bildteil - die Navigation (Buttons und horizontales Menü) bleibt bestehen. 
 
 ## ÖH
