@@ -16,8 +16,18 @@ In news.html ist ersichtlich, dass die Öffnungszeiten in einer Tabelle dargeste
 
 Sollten sich die Öffnungszeiten in Zukunft ändern, muss dies in der Datei oeffnungszeiten.csv vermerkt werden. Die Änderungen werden automatisch übernommen und dargestellt.  
 
-## Leitfaden
+## Leitfäden
+Die Idee der Integration der Leitfäden ist in Zusammenarbeit mit dem Masterstudiengang BPM entstanden. Im Rahmen einer Lehrveranstaltung wurden dort wichtige Prozesse der FH Burgenland grafisch aufbereitet. So sollen sich neue Studierende schnell zurechtfinden und über Abläufe an der FH informieren können. Die Dateien wurden uns von Silke Palkovits-Rauter, Studiengangsleiterin des Masterstudiums Business Process Engineering & Management (BPM) zur Verfügung gestellt. 
 
+Insgesamt gibt es sechs einzelne Leitfäden, die auf dieser Unterseite dargestellt werden.
+* Der 1. Tag an der FH
+* Ablauf einer Lehrveranstaltung
+* Benotung
+* Anrechnung von Lehrveranstaltungen
+* Studienabschluss
+* Alumni Botschafter
+Mit einem Klick auf den jeweiligen Butten wird das dazugehörige Bild aufgerufen. Das macht die Funktion `changeImage` möglich, die jedem `<button>` zugewiesen wurde. In news.js ist definiert, wie die Funktion `changeImage` aufgebaut ist. 
+Unterhalb der sechs Buttons werden die jeweiligen Bilder angezeigt. Mit jedem Button ist ein anderes Bild verknüpf, das durch den Klick aufgerufen wird. So ist die Navigation für den User so einfach wie möglich gestaltet und er muss nicht zwischen verschiedenen Seiten hin und her springen. Für den User ändert sich nur der Bildteil - die Navigation (Buttons und horizontales Menü) bleibt bestehen. 
 
 ## ÖH
 Informationen rund um die ÖH der FH Burgenland waren bereits Teil der [[FH App 1.0|Die FH App 1.0]]. Da die ÖH als Vertretung aller Studierenden einen relevanten Teil des Studiums an der FH Burgenland darstellt, hat sich das MIMK-2016-Team dazu entschieden auch in der neuen Version der FH App diese Infos unterzubringen. 
