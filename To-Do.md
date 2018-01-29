@@ -27,6 +27,7 @@ Babsi
 * [done] Alumni Seite mit Link zur Alumni Website
 
 # Fehler
+* Problem: P-Pläne sind so schmal, dass man teilweise den Weg nicht mehr sieht, wenn sich die "Gebäudewechsel-Grafik" drüberlegt
 * Mail-To + Tel: Verlinkung funktioniert nicht auf mobilen Devices -> Macher fragen!
 - on click Funktion mit JavaScript und dann auf alle Links (ÖH) anwenden. - Plugin?
 * Landscape Modus deaktivieren
