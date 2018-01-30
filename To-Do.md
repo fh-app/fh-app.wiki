@@ -25,6 +25,7 @@ Babsi
 * Mensa Seite (mit iframe und Link --> whitelisting!)
 * Stundenplan Seite anpassen (Dummy text?)
 * [done] Alumni Seite mit Link zur Alumni Website
+* Impressum bzw. "About" Seite verlinken
 
 # Fehler
 * Problem: P-Pläne sind so schmal, dass man teilweise den Weg nicht mehr sieht, wenn sich die "Gebäudewechsel-Grafik" drüberlegt
