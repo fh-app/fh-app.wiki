@@ -1,1 +1,1 @@
-FHApp - Die App der FH Burgenland
+FH Burgenland App - Die App, die Besonderes zusammenbringt
