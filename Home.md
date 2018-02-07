@@ -4,7 +4,7 @@ Als Studierende der FH Burgenland, haben wir im Rahmen der Entwicklungsredaktion
 
 Für etwaige Fragen stehen wir euch natürlich jederzeit zur Verfügung, gerne auch nach Studienabschluss :-)
 
-## Daniel Handl
-## Michaela Matznetter
-## Simone Peter-Ivkic
-## Barbara Zartl
+### ## Daniel Handl
+### ## Michaela Matznetter
+### ## Simone Peter-Ivkic
+### ## Barbara Zartl
