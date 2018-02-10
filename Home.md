@@ -6,7 +6,7 @@ Außerdem bietet ein Wiki den Vorteil, dass neue Entwicklungen hier einfach hinz
 Für etwaige Fragen stehen wir euch natürlich jederzeit zur Verfügung, gerne auch nach dem Studienabschluss.
 
 ### Das Team 2017/18:
-Daniel Handl
-Michaela Matznetter
-Simone Peter-Ivkic
-Barbara Zartl
+Daniel Handl<br>
+Michaela Matznetter<br>
+Simone Peter-Ivkic<br>
+Barbara Zartl<br>
