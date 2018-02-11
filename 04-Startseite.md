@@ -4,7 +4,7 @@ Die Startseite der FH Burgenland App spielt im wörtlichen Sinne eine zentrale R
 * optisch ansprechend und nicht zu überladen
 * passend zum Corporate Design der FH-Burgenland
 
-Um diese Punkte erfüllen zu können, war es nötig herauszufinden, was die potentiellen UserInnen wollen und brauchen. Diese Faktoren wurden mittels [zweier Befragungen und einer Focus-Gruppe](https://github.com/fh-app/fh-app/wiki/Umfrage-und-Fokusgruppe) erhoben. Beispielsweise kam die Idee die Features in quadratischen Buttons anzuordnen von einer Probandin.
+Um diese Punkte erfüllen zu können, war es nötig herauszufinden, was die potentiellen UserInnen wollen und brauchen. Diese Faktoren wurden mittels [[zweier Befragungen und einer Fokusgruppe|03.2 Umfrage und Fokusgruppe] erhoben. Beispielsweise kam die Idee die Features in quadratischen Buttons anzuordnen von einer Probandin.
 
 ## Die Feature-Übersicht
 Hier finden sich alle Funktionen der Applikation. Diese sind in zwei Spalten in quadratischen Kacheln angeordnet. In ihrer Größe sind sie dynamisch, was gewährleistet, dass egal wie welche Bildschirmgröße und -auflösung das Endgerät hat, es immer zwei Spalten sind. Da es bereits mehr Funktionen gibt, als auf einen Bildschirm passen, kann hier vertikal gescrollt werden. Aufgrund des kachelförmigen Layouts kann die App problemlos um weiter Funktionen erweitert werden.
