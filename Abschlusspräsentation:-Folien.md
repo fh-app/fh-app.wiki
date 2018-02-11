@@ -1,10 +1,10 @@
 Hier finden sich die Folien der ERED Abschluss-Präsentation von MIMK16 aus dem WS17.
 
 ![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/Folie1.JPG)
-![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/folie2.jpg)
-![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/folie3.jpg)
-![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/folie4.jpg)
-![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/folie5.jpg)
-![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/folie6.jpg)
-![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/folie7.jpg)
-![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/folie8.jpg)
+![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/Folie2.JPG)
+![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/Folie3.JPG)
+![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/Folie4.JPG)
+![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/Folie5.JPG)
+![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/Folie6.JPG)
+![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/Folie7.JPG)
+![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/Folie8.JPG)
