@@ -1,6 +1,6 @@
 Hier finden sich die Folien der ERED Abschluss-Präsentation von MIMK16 aus dem WS17.
 
-![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/Folie1.jpg)
+![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/Folie1.JPG)
 ![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/folie2.jpg)
 ![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/folie3.jpg)
 ![Phone Gap](https://github.com/fh-app/fh-app/blob/master/www/wiki-images/folie4.jpg)
