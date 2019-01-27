@@ -10,3 +10,9 @@ Daniel Handl<br>
 Michaela Matznetter<br>
 Simone Peter-Ivkic<br>
 Barbara Zartl<br>
+
+
+### Das Team 2018/19:
+Mariella Kutschera<br>
+Lena Benker<br>
+Stefanie Zaiser<br>
