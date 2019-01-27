@@ -8,7 +8,7 @@
 <li>Zuständigkeiten wurden geklärt</li>
 </ul>
 
-<h2>To Do für „Projekt FH-App 3.0“: </h2>
+<h2>To Do für „Projekt FH-App 4.0“: </h2>
 <ul>
 <li>Klärung, ob das Projekt eine App bleibt oder eine progressive App wird</li>
 <li>App-Implementierung in Google Store & App Store</li>
