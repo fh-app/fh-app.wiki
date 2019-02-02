@@ -2,4 +2,4 @@
 Gruppe 2: Lena Benker, Marielle Kutschera, Stefanie Zaiser
 
 
-![](file:///Users/Stefanie/Desktop/Folie1.png)
+![Folie 1](https://user-images.githubusercontent.com/32220877/52163048-ca49b700-26dc-11e9-8be4-7492a02e5db4.png)
