@@ -6,3 +6,4 @@ Gruppe 2: Lena Benker, Marielle Kutschera, Stefanie Zaiser
 
 ![Stand FH App Jänner 2019](https://user-images.githubusercontent.com/32220877/52163062-0aa93500-26dd-11e9-90e2-9dcc405b63fd.png)
 
+![Screenshots FH App](https://user-images.githubusercontent.com/32220877/52163075-39271000-26dd-11e9-8ada-74cb2aeead91.png)
